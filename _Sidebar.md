@@ -1,1 +1,1 @@
-[Your-First-Time-with-Databricks-&-Tablea](https://github.com/Fera95/net-zero-fund-allocation/wiki/Your-First-Time-with-Databricks-&-Tableau)
+[net-zero-fund-allocation](https://github.com/Fera95/net-zero-fund-allocation/wiki/Your-First-Time-with-Databricks-&-Tableau)
